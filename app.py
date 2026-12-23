@@ -45,7 +45,7 @@ def build_and_run_crew(topic: str, api_key: str, model_name: str) -> str:
     os.environ["GROQ_API_KEY"] = api_key
 
     llm = LLM(
-        model=model_name,
+        model='groq/openai/gpt-oss-120b,
         api_key=api_key,
         temperature=0.3,
     )
