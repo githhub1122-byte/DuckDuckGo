@@ -1,4 +1,2 @@
-__pycache__/
-*.py[cod]
-.env
-.streamlit/secrets.toml
+streamlit>=1.40.0
+ddgs>=9.16.1
